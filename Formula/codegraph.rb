@@ -4,21 +4,21 @@ class Codegraph < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/colbymchenry/codegraph/releases/download/v1.6.2/codegraph-darwin-arm64.tar.gz"
-      sha256 "d74d1bfb4060db63ec3c2b72c4e17f76c31978af3bad6ace4370d1501ac0662e"
+      url "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-darwin-arm64.tar.gz"
+      sha256 "76ed0835ec605ee7c3542325c33af358e53f75db9280eae1eea6636f62f7542e"
     else
-      url "https://github.com/colbymchenry/codegraph/releases/download/v1.6.2/codegraph-darwin-x64.tar.gz"
-      sha256 "53d1a4d1a9af31d6cec11b346df2ae792087081e13f623f583e27783c1e7f9bc"
+      url "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-darwin-x64.tar.gz"
+      sha256 "7948dfea4a74d63bfb68c700091de89dbd372e76c47ba9ce56fecb021afa430e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/colbymchenry/codegraph/releases/download/v1.6.2/codegraph-linux-arm64.tar.gz"
-      sha256 "c8c6be292be21d00dea26bad8b28d434731cf612fb8cc475dc10f5b3038b5b64"
+      url "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-linux-arm64.tar.gz"
+      sha256 "bc1628a1c1aed58db08976fcbf7f297c9a166b6a112c09ca08c588549c4e4dec"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/colbymchenry/codegraph/releases/download/v1.6.2/codegraph-linux-x64.tar.gz"
-      sha256 "ef0af416092128fb1ccc723786000b7edf4a6971fe604acd08bf966e4f37b828"
+      url "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-linux-x64.tar.gz"
+      sha256 "55910bef8053997c5ffd0224e87d6543a498f0ad7ac320458fb33df662217a16"
     end
   end
 
@@ -28,6 +28,6 @@ class Codegraph < Formula
   end
 
   test do
-    assert_match "1.6.2", shell_output("#{bin}/codegraph --version")
+    assert_match "1.6.7", shell_output("#{bin}/codegraph --version")
   end
 end
