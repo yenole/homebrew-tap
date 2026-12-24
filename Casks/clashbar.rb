@@ -1,13 +1,13 @@
 cask "clashbar" do
-  version "0.3.6"
+  version "0.3.7"
 
   on_arm do
-    sha256 "f25bd38eca4992292535675458a1260c8a5af32b5d7ffd83f3c78869fa48cc19"
+    sha256 "630b5fe27d46198150f4efd6a0f2e64ed532429bbddaa951a058c16f4393c36c"
 
     url "https://github.com/Sitoi/ClashBar/releases/download/v#{version}/ClashBar-#{version}-apple-silicon.dmg"
   end
   on_intel do
-    sha256 "f2ab4eaf1720c418e18132ef2d6b0dc5417b89ca2165251a201a7e46f3a57716"
+    sha256 "18d03d3ec2a7082b27fa2f4ea59d4f0a0f71d01705fd5761a849d668118e48ba"
 
     url "https://github.com/Sitoi/ClashBar/releases/download/v#{version}/ClashBar-#{version}-intel.dmg"
   end
